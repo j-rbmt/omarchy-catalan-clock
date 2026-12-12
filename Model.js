@@ -390,27 +390,27 @@ var TRANSITION_KINDS = ["scramble", "typewriter", "wipe", "dissolve", "flap", "m
 
 // Labels and blurbs for the options menu.
 var TRANSITION_OPTIONS = [
-  { value: "none", label: "None", tooltip: "Change instantly" },
-  { value: "scramble", label: "Scramble", tooltip: "Changed letters flicker, then lock in left to right" },
-  { value: "typewriter", label: "Typewriter", tooltip: "Backspace the old ending, type the new one" },
-  { value: "wipe", label: "Wipe", tooltip: "A => sweeps across, leaving the new text" },
-  { value: "dissolve", label: "Dissolve", tooltip: "Old text crumbles to dots, new text condenses" },
-  { value: "flap", label: "Split-flap", tooltip: "Each changed letter rolls through the alphabet like a station board" },
-  { value: "marquee", label: "Marquee", tooltip: "Old text scrolls out left as the new one scrolls in" },
-  { value: "binary", label: "Binary", tooltip: "Changed letters turn to 0s and 1s, then decode" },
-  { value: "center", label: "Center out", tooltip: "New text spreads out from the middle" },
-  { value: "glitch", label: "Glitch", tooltip: "Corrupted bursts, then the new text snaps in" },
-  { value: "rain", label: "Rain", tooltip: "Letters drop in as | then settle, in random order" },
-  { value: "shade", label: "░▒▓ Shade", tooltip: "Changed letters fade through ░▒▓█ and back out" },
-  { value: "braille", label: "⣿ Braille", tooltip: "Changed letters dissolve into braille dots, then resolve" },
-  { value: "bars", label: "▁▄█ Bars", tooltip: "Changed letters fill up like a level meter, then drain into the new text" },
-  { value: "random", label: "Random", tooltip: "A different one each minute" }
+  { value: "none", label: "Cap", tooltip: "Canvia a l'instant" },
+  { value: "scramble", label: "Remenar", tooltip: "Les lletres canviades parpellegen i es fixen d'esquerra a dreta" },
+  { value: "typewriter", label: "Màquina d'escriure", tooltip: "Esborra el final antic i escriu el nou" },
+  { value: "wipe", label: "Escombrat", tooltip: "Un => passa per sobre i deixa el text nou" },
+  { value: "dissolve", label: "Dissoldre", tooltip: "El text antic es desfà en punts i el nou es condensa" },
+  { value: "flap", label: "Panell d'estació", tooltip: "Cada lletra canviada recorre l'alfabet com un panell d'estació" },
+  { value: "marquee", label: "Desplaçament", tooltip: "El text antic surt per l'esquerra mentre entra el nou" },
+  { value: "binary", label: "Binari", tooltip: "Les lletres canviades es tornen 0 i 1 i després es descodifiquen" },
+  { value: "center", label: "Des del centre", tooltip: "El text nou s'estén des del mig" },
+  { value: "glitch", label: "Error", tooltip: "Ràfegues corruptes i després apareix el text nou" },
+  { value: "rain", label: "Pluja", tooltip: "Les lletres cauen com a | i s'assenten en ordre aleatori" },
+  { value: "shade", label: "░▒▓ Ombra", tooltip: "Les lletres canviades s'esvaeixen per ░▒▓█ i tornen" },
+  { value: "braille", label: "⣿ Braille", tooltip: "Les lletres canviades es desfan en punts braille i es refan" },
+  { value: "bars", label: "▁▄█ Barres", tooltip: "Les lletres canviades s'omplen com un vúmetre i es buiden en el text nou" },
+  { value: "random", label: "Aleatori", tooltip: "Una de diferent cada minut" }
 ]
 
 var TRANSITION_SPEEDS = [
-  { value: "400", label: "Fast" },
+  { value: "400", label: "Ràpida" },
   { value: "700", label: "Normal" },
-  { value: "1200", label: "Slow" }
+  { value: "1200", label: "Lenta" }
 ]
 
 var SHADE_RAMP = ["░", "▒", "▓", "█"]

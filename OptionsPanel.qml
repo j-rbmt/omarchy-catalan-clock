@@ -88,15 +88,15 @@ Panel {
           spacing: Style.space(10)
 
           PanelSectionHeader {
-            text: "CLOCK"
+            text: "RELLOTGE"
             foreground: root.contentForeground
             fontFamily: root.contentFontFamily
           }
 
           ButtonGroup {
             options: [
-              { value: "catalan", label: "Català", tooltip: "Time written out in Catalan words" },
-              { value: "normal", label: "Normal", tooltip: "Plain digital time" }
+              { value: "catalan", label: "Català", tooltip: "L'hora escrita amb paraules en català" },
+              { value: "normal", label: "Normal", tooltip: "Hora digital" }
             ]
             value: root.clockStyle
             focusable: false
@@ -136,7 +136,7 @@ Panel {
           PanelSeparator { foreground: root.contentForeground }
 
           PanelSectionHeader {
-            text: "ANIMATION"
+            text: "ANIMACIÓ"
             foreground: root.contentForeground
             fontFamily: root.contentFontFamily
           }
@@ -163,7 +163,7 @@ Panel {
 
           PanelSectionHeader {
             visible: root.transitionValue === "random"
-            text: "RANDOM PICKS FROM"
+            text: "L'ATZAR TRIA ENTRE"
             foreground: root.contentForeground
             fontFamily: root.contentFontFamily
           }
@@ -191,7 +191,7 @@ Panel {
 
           PanelSectionHeader {
             visible: root.transitionValue !== "none"
-            text: "SPEED"
+            text: "VELOCITAT"
             foreground: root.contentForeground
             fontFamily: root.contentFontFamily
           }
@@ -212,10 +212,10 @@ Panel {
           Toggle {
             visible: root.transitionValue !== "none"
             width: parent.width
-            label: "Animate in power saver"
+            label: "Animar en estalvi d'energia"
             description: root.powerSaver
-              ? (root.animateInPowerSaver ? "Power saver is on — animating anyway" : "Power saver is on — animations paused")
-              : "Off: animations pause while the power-saver profile is active"
+              ? (root.animateInPowerSaver ? "Estalvi d'energia actiu: s'anima igualment" : "Estalvi d'energia actiu: animacions aturades")
+              : "Desactivat: les animacions s'aturen amb el perfil d'estalvi d'energia"
             checked: root.animateInPowerSaver
             foreground: root.contentForeground
             fontFamily: root.contentFontFamily
