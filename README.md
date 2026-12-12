@@ -3,6 +3,8 @@
 Un giny per a la barra d'[Omarchy](https://omarchy.org) que escriu l'hora en
 català, a la manera tradicional, amb quarts:
 
+![El rellotge a la barra d'Omarchy](docs/screenshot.png)
+
 | Hora  | La barra mostra |
 |-------|-----------------|
 | 9:00  | les nou del matí |
