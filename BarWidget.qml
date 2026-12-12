@@ -14,7 +14,7 @@ import "Model.js" as Model
 // middle click opens the timezone picker.
 BarWidget {
   id: root
-  moduleName: "catalan.clock"
+  moduleName: "jrbm.catalan-clock"
 
   property date displayDate: clock.date
 
@@ -266,7 +266,7 @@ BarWidget {
   }
 
   IpcHandler {
-    target: "catalan.clock"
+    target: "jrbm.catalan-clock"
 
     function refresh(): void { root.broadcast("refresh") }
     function resync(): void { root.broadcast("resync") }

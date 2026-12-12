@@ -22,16 +22,17 @@ triar entre l'estil català i el rellotge normal.
 ## Instal·lació
 
 ```sh
-git clone https://github.com/j-rbmt/omarchy-catalan-clock ~/.config/omarchy/plugins/catalan.clock
-omarchy restart shell
+omarchy plugin add https://github.com/j-rbmt/omarchy-catalan-clock --enable
 ```
 
-Després afegeix `catalan.clock` a la barra, des del selector de ginys o a
-`~/.config/omarchy/shell.json`:
+L'ordre clona el giny, el valida i et pregunta a quina part de la barra el vols.
+També el pots afegir a mà a `~/.config/omarchy/shell.json`:
 
 ```json
-{ "id": "catalan.clock", "clockStyle": "catalan" }
+{ "id": "jrbm.catalan-clock", "clockStyle": "catalan" }
 ```
+
+Per actualitzar-lo: `omarchy plugin update jrbm.catalan-clock`.
 
 ## Opcions
 

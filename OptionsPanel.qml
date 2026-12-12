@@ -11,7 +11,7 @@ import "Model.js" as Model
 // widget, so the menu is just a view of the clock's own settings.
 Panel {
   id: root
-  moduleName: "catalan.clock"
+  moduleName: "jrbm.catalan-clock"
   manageIpc: false
 
   property var anchorItem: null

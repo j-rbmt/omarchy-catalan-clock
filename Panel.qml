@@ -16,7 +16,7 @@ import "Model.js" as Model
 // anchor against.
 Panel {
   id: root
-  moduleName: "catalan.clock"
+  moduleName: "jrbm.catalan-clock"
   ipcTarget: "omarchy.clock"
   manageIpc: false
 
