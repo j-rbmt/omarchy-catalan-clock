@@ -19,6 +19,10 @@ Va començar com una còpia del rellotge que porta Omarchy, així que conserva e
 calendari desplegable i els formats digitals habituals. A les opcions pots
 triar entre l'estil català i el rellotge normal.
 
+En fer clic al rellotge s'obre el calendari, amb el progrés de l'any i de la vida:
+
+![El calendari desplegable](docs/menu.png)
+
 ## Instal·lació
 
 ```sh
