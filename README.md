@@ -40,6 +40,10 @@ Per actualitzar-lo: `omarchy plugin update jrbm.catalan-clock`.
 
 ## Opcions
 
+El menú d'opcions permet triar l'estil, l'animació en canviar l'hora i la velocitat:
+
+![El menú d'opcions](docs/options.png)
+
 | Opció | Valors | Per defecte |
 |-------|--------|-------------|
 | `clockStyle` | `catalan`, `normal` | `catalan` |
