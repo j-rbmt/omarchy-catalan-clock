@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "catalan.clock",
+  "name": "Catalan Clock",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Clock showing time in the Catalan written language",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Catalan Clock",
+    "description": "Clock showing time in the Catalan written language",
+    "category": "Time",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.clock"
+  }
+}
