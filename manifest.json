@@ -3,7 +3,7 @@
   "id": "catalan.clock",
   "name": "Catalan Clock",
   "version": "1.0.0",
-  "author": "Omarchy",
+  "author": "Jaume Rovira Baurier",
   "description": "Clock showing time in the Catalan written language",
   "kinds": [
     "bar-widget"
